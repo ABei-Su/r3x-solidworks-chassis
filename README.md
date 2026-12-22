@@ -1,6 +1,10 @@
-# R3X SolidWorks Chassis
+![R3X Chassis · SOLIDWORKS   /   320 × 240 mm](.github/overview.svg)
 
-R3X 320 × 240 mm 小车底盘的 SolidWorks 零件模型，以及 Windows / SolidWorks COM 连接与建模工具源码。
+# R3X 小车底盘模型
+
+根据孔位图重建的 SolidWorks 零件及 Windows 建模工具。已有外轮廓与圆孔，槽孔、公差和装配尺寸仍需复核。
+
+**[零件模型](models/R3X_Chassis_320x240x3mm.SLDPRT)　 · 　[自动化源码](SolidWorksBridge/Program.cs)　 · 　[文件校验](models/checksums.json)**
 
 ## 下载模型
 
@@ -63,3 +67,14 @@ CHANGELOG.md                     发布记录
 ## 校验模型
 
 `models/checksums.json` 记录发布模型文件的 SHA-256。可使用 PowerShell `Get-FileHash -Algorithm SHA256` 检查下载文件。
+
+在仓库根目录运行以下 PowerShell 命令。若文件不符，先核对下载版本，再打开模型。
+
+```powershell
+$record = Get-Content -Raw ./models/checksums.json | ConvertFrom-Json
+$model = Get-Item -LiteralPath (Join-Path ./models $record.file)
+if ($model.Length -ne $record.bytes -or (Get-FileHash -LiteralPath $model.FullName -Algorithm SHA256).Hash -ne $record.sha256) {
+    throw "模型大小或 SHA-256 与发布记录不符"
+}
+Write-Output "模型文件校验通过"
+```

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 232" role="img" aria-label="R3X Chassis">
+<title>R3X Chassis</title>
+<style>:root{--bg:#0c1928;--ink:#f5f8fc;--accent:#85BCFF}
+.bg,.face{fill:var(--bg,#0c1928)} .accent,.solid{fill:var(--accent,#85BCFF)} .line{stroke:var(--accent,#85BCFF)} .title{fill:var(--ink,#f5f8fc)}</style>
+<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" class="accent" opacity=".23"/></pattern></defs>
+<rect width="1100" height="232" rx="20" class="bg"/>
+<rect x="610" y="12" width="472" height="208" fill="url(#grid)"/>
+<g font-family="Arial, sans-serif"><rect x="49" y="43" width="26" height="4" class="accent"/>
+<text x="90" y="51" class="accent" font-size="16" font-weight="bold" letter-spacing="3">MECHANICAL DESIGN</text>
+<text x="46" y="135" class="title" font-weight="bold" font-size="68" letter-spacing="-2">R3X Chassis</text>
+<text x="50" y="188" class="accent" font-family="Consolas,monospace" font-size="21" letter-spacing="1.5">SOLIDWORKS   /   320 × 240 mm</text></g>
+<g transform="translate(847 116)" fill="none" class="line" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"><g transform="skewX(-24) scale(1 .72)"><rect x="-122" y="-95" width="244" height="190" rx="20"/><rect x="-117" y="-90" width="234" height="180" rx="18"/><circle cx="-93" cy="-68" r="5" /><circle cx="-93" cy="68" r="5" /><circle cx="-64" cy="-68" r="5" /><circle cx="-64" cy="68" r="5" /><circle cx="-32" cy="-68" r="5" /><circle cx="-32" cy="68" r="5" /><circle cx="0" cy="-68" r="5" /><circle cx="0" cy="68" r="5" /><circle cx="32" cy="-68" r="5" /><circle cx="32" cy="68" r="5" /><circle cx="64" cy="-68" r="5" /><circle cx="64" cy="68" r="5" /><circle cx="93" cy="-68" r="5" /><circle cx="93" cy="68" r="5" /><circle cx="-75" cy="0" r="20" /><circle cx="75" cy="0" r="20" /><rect x="-31" y="-39" width="62" height="78" rx="6"/></g></g></svg>
